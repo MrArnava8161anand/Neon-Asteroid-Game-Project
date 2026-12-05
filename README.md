@@ -4,6 +4,8 @@ A high-performance, 60 FPS retro-futuristic **Asteroids** arcade game built dire
 
 Pilot the swept-wing **Eagle Interceptor** through non-Euclidean wrap-around space, shatter procedurally generated mineral-veined asteroids, battle alien saucers, and climb the persistent local Hall of Fame.
 
+## This game is made with the help of Google AIStudio & my knowledge .
+## Deployment is done through VERCEL app .
 ---
 
 ## Project Overview
@@ -85,8 +87,4 @@ Pilot the swept-wing **Eagle Interceptor** through non-Euclidean wrap-around spa
 │       └── TouchControls.tsx     # On-screen controls for touch devices
 └── package.json
 
----
-
-## This game is made with the help of Google AIStudio & my knowledge .
-## Deployment is done through VERCEL app .
-
+--
