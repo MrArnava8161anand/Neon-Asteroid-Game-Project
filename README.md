@@ -85,7 +85,8 @@ Pilot the swept-wing **Eagle Interceptor** through non-Euclidean wrap-around spa
 │       └── TouchControls.tsx     # On-screen controls for touch devices
 └── package.json
 
+---
 
-This game is made with the help of Google AIStudio & my knowledge .
-Deployment is done through VERCEL app .
+## This game is made with the help of Google AIStudio & my knowledge .
+## Deployment is done through VERCEL app .
 
