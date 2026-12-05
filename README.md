@@ -4,17 +4,15 @@ A high-performance, 60 FPS retro-futuristic **Asteroids** arcade game built dire
 
 Pilot the swept-wing **Eagle Interceptor** through non-Euclidean wrap-around space, shatter procedurally generated mineral-veined asteroids, battle alien saucers, and climb the persistent local Hall of Fame.
 
-## This game is made with the help of Google AIStudio & my knowledge .
-## Deployment is done through VERCEL app .
----
+---- 
 
 ## Project Overview
 
 **Neon Asteroids** modernizes the classic 1979 arcade shooter with smooth 60 FPS vector-and-gradient rendering, momentum-based 360° flight physics, procedural geological asteroids, and a real-time synthesized chiptune soundtrack. Every visual element (from the Eagle starfighter and deep-space nebula to craters, explosions, and radar) and every sound effect (lasers, thruster rumble, UFO warbles, and looping music) is generated programmatically at runtime.
 
 
-### This game is made with the help of Google AIStudio & my knowledge .
-### Deployment is done through VERCEL app .
+This game is made with the help of Google AIStudio & my knowledge .
+Deployment is done through VERCEL app .
 ---
 
 ## Key Features
