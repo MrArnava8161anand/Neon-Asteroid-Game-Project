@@ -1,0 +1,118 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    margin: 0;
+    padding: 0;
+    background-color: #03040b;
+    color: #e2e8f0;
+    overflow: hidden;
+    user-select: none;
+    -webkit-user-select: none;
+    font-family: 'Chakra Petch', sans-serif;
+    touch-action: manipulation;
+  }
+}
+
+.font-arcade {
+  font-family: 'Orbitron', sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+
+.font-display {
+  font-family: 'Audiowide', 'Orbitron', sans-serif;
+}
+
+.font-orbitron {
+  font-family: 'Orbitron', sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+
+.font-audiowide {
+  font-family: 'Audiowide', sans-serif;
+}
+
+.font-cyber {
+  font-family: 'Chakra Petch', sans-serif;
+}
+
+.font-tech {
+  font-family: 'Chakra Petch', 'Share Tech Mono', sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+
+.font-mono-tech {
+  font-family: 'Share Tech Mono', monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Luxury Neon & Metallic Effects */
+.neon-glow-cyan {
+  text-shadow: 0 0 8px rgba(0, 240, 255, 0.75), 0 0 22px rgba(0, 240, 255, 0.35);
+}
+
+.neon-glow-pink {
+  text-shadow: 0 0 8px rgba(255, 0, 127, 0.75), 0 0 22px rgba(255, 0, 127, 0.35);
+}
+
+.neon-glow-amber {
+  text-shadow: 0 0 8px rgba(255, 195, 50, 0.75), 0 0 20px rgba(255, 183, 3, 0.35);
+}
+
+.neon-glow-green {
+  text-shadow: 0 0 8px rgba(57, 255, 20, 0.7), 0 0 18px rgba(57, 255, 20, 0.35);
+}
+
+.neon-box-cyan {
+  box-shadow: 0 0 24px rgba(0, 240, 255, 0.2), inset 0 0 18px rgba(0, 240, 255, 0.08);
+  border-color: rgba(0, 240, 255, 0.65);
+}
+
+.neon-box-pink {
+  box-shadow: 0 0 24px rgba(255, 0, 127, 0.22), inset 0 0 18px rgba(255, 0, 127, 0.08);
+  border-color: rgba(255, 0, 127, 0.65);
+}
+
+.luxury-panel {
+  background: linear-gradient(155deg, rgba(10, 15, 34, 0.94) 0%, rgba(5, 7, 18, 0.97) 100%);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.75), 0 0 35px rgba(0, 240, 255, 0.14), inset 0 1px 0 rgba(255, 255, 255, 0.12);
+}
+
+/* Subtle CRT Monitor Scanline effect */
+.crt-overlay {
+  pointer-events: none;
+  background: linear-gradient(
+    rgba(18, 16, 16, 0) 50%,
+    rgba(0, 0, 0, 0.24) 50%
+  ),
+  linear-gradient(
+    90deg,
+    rgba(255, 0, 0, 0.02),
+    rgba(0, 255, 0, 0.01),
+    rgba(0, 0, 255, 0.02)
+  );
+  background-size: 100% 3px, 6px 100%;
+}
+
+.crt-vignette {
+  pointer-events: none;
+  background: radial-gradient(circle at center, transparent 62%, rgba(0, 0, 0, 0.65) 100%);
+}
+
+@keyframes fade-in {
+  from { opacity: 0; transform: scale(0.985); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+.animate-fade-in {
+  animation: fade-in 0.2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes pulse-slow {
+  0%, 100% { opacity: 0.25; transform: scale(0.98); }
+  50% { opacity: 0.45; transform: scale(1.02); }
+}
+
+.animate-pulse-slow {
+  animation: pulse-slow 3s infinite ease-in-out;
+}

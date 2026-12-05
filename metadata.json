@@ -1,0 +1,6 @@
+{
+  "name": "Neon Asteroids - 80s Retro Arcade",
+  "description": "High-performance retro 60fps Asteroids arcade game with 360-degree vector physics, screen wrap-around, neon visual effects, procedural chiptune music, progressive waves, and persistent local leaderboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
