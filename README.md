@@ -67,6 +67,10 @@ This game can be played on laptop / desktop only .
 | **Mute / Unmute Audio** | `M` | HUD Speaker button |
 
 ---
+## AUTHOR 
+
+**ARNAVA ANAND**
+
 
 ## Project Structure
 
@@ -90,10 +94,4 @@ This game can be played on laptop / desktop only .
 │       └── TouchControls.tsx     # On-screen controls for touch devices
 └── packa
 ge.json
-
---
-
-## AUTHOR 
-
-**ARNAVA ANAND**
 
