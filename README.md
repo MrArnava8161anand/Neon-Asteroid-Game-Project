@@ -10,7 +10,7 @@ Pilot the swept-wing **Eagle Interceptor** through non-Euclidean wrap-around spa
 
 **Neon Asteroids** modernizes the classic 1979 arcade shooter with smooth 60 FPS vector-and-gradient rendering, momentum-based 360° flight physics, procedural geological asteroids, and a real-time synthesized chiptune soundtrack. Every visual element (from the Eagle starfighter and deep-space nebula to craters, explosions, and radar) and every sound effect (lasers, thruster rumble, UFO warbles, and looping music) is generated programmatically at runtime.
 
-This game is made with the help of Google AIStudio & my knowledge .
+This game is made with the help of Google AIStudio & my knowledge . Learned about the surface knowledge of the tech used in building of the game .
 Deployment is done through VERCEL app .
 
 This game can be played on laptop / desktop only . 
@@ -88,6 +88,12 @@ This game can be played on laptop / desktop only .
 │       ├── PauseOverlay.tsx      # Pause menu (Resume, Restart, Controls, Main Hangar)
 │       ├── HelpModal.tsx         # Flight manual & power-up reference
 │       └── TouchControls.tsx     # On-screen controls for touch devices
-└── package.json
+└── packa
+ge.json
 
 --
+
+## AUTHOR 
+
+**ARNAVA ANAND**
+
