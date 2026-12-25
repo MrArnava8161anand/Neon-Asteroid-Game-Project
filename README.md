@@ -13,7 +13,6 @@ Pilot the swept-wing **Eagle Interceptor** through non-Euclidean wrap-around spa
 This game is made with the help of Google AIStudio & my knowledge . Learned about the surface knowledge of the tech used in building of the game .
 Deployment is done through VERCEL app .
 
-This game can be played on laptop / desktop only . 
 
 ---
 
